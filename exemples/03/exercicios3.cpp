@@ -1,12 +1,5 @@
-/*Autor: Victor Bueno
- Programa pisca LED usando class
-  Desccrição: usando o class para manipular o led
-    Data: 9/04/2026
-    Versão:   1.0
-*/
+#include <"LED.h>
 
-#include <Arduino.h>
-#include "LED.h"
 Led ledA(40);
 const uint8_t pinBotaoBoot = 0;
 void setup()
