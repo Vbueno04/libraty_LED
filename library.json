@@ -2,7 +2,7 @@
     "nome" : "LED",
     "version" : "1.0.0",
     " description" : "Biblioteca para o controle nao boqueante de LED com suporte a ligar, desligar, alternar, temporizacao e posicadas",
-    "keywerds" : ["Led," "arduino" , "esp32" , "non - blocking"],
+    "keywerds" : ["Led", "arduino" , "esp32" , "non - blocking"],
     "authors" : [
         {
             "nome" : "Victor Bueno"
